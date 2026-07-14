@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        <!-- Event handler is a function that is called when an event occurs. -->
+    </p>
+   
+    <a href="https://www.google.com" onmouseover="console.log('event triggered')">Google</a>
+    <br><br>
+    <a href="https://www.google.com" onclick="console.log('event triggered')">Google</a>
+    <br><br>
+    <a href="https://www.google.com" onmouseover="alert('event triggered')">Google</a>  <!--display an alert box when the mouse pointer moves over the link-->
+    <br><br>
+    <a href="https://www.google.com" ondblclick="console.log('event triggered')">Google</a> <!--display a message in the console when the link is double-clicked-->
+    <br><br>
+    <a href="https://www.google.com" onkeydown="console.log('event triggered')">Google</a> <!--display a message in the console when a key is pressed while the link is focused-->
+    <br><br>
+    <a href="https://www.google.com" ondrag="console.log('event triggered')">Google</a> <!--display a message in the console when the link is being dragged-->
+    <br><br>
+    <a href="https://www.google.com" ondrop="console.log('event triggered')">Google</a> <!--display a message in the console when an element is dropped on the link-->
+    <br><br>    
+    <a href="https://www.google.com" onfocus="console.log('event triggered')">Google</a> <!--display a message in the console when the link receives focus-->
+    <br><br>    
+    <a href="https://www.google.com" onblur="console.log('event triggered')">Google</a> <!--display a message in the console when the link loses focus-->
+    <br><br>    
+    <a href="https://www.google.com" oninput="console.log('event triggered')">Google</a> <!--display a message in the console when the value of an input element changes-->
+    <br><br>    
+    <a href="https://www.google.com" onscroll="console.log('event triggered')">Google</a> <!--display a message in the console when the link is scrolled-->
+    <br><br>
+    <a href="https://www.google.com" onresize="console.log('event triggered')">Google</a> <!--display a message in the console when the window is resized-->
+    <br><br>
+    <a href="https://www.google.com" onerror="console.log('event triggered')">Google</a> <!--display a message in the console when an error occurs while loading the link-->
+    <br><br>
+    
+    <!-- Calling a event using a internal js function -->
+      <a href="https://www.google.com" onmouseover="handleMouseOver()">Google</a>
+
+      <script>
+        function handleMouseOver() {
+            console.log('event triggered');
+        }
+        </script>
+
+
+        
+</body>
+</html>
